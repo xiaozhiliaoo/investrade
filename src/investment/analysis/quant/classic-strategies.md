@@ -46,5 +46,23 @@ youtube网红策略200EMA+MACD trading strategy
 
 ## R-breaker
 
+股指期货
 
+Richard Saidenberg
+
+## 菲阿里四价
+
+
+
+
+
+# 零基础学量化—MC版
+
+布林带
+
+抛物线指标
+
+阿隆指标 黎明曙光 图莎尔·钱德（Tushar Chande）
+
+PSY 心理线指标
 

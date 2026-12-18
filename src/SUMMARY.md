@@ -101,6 +101,7 @@
         - [81.华尔街之舞](investment/read/books/huazhang-finance/81-the-dance-of-the-market.md)
       - [舵手证券经典](investment/read/books/duoshou/intro.md)
         - [27.高胜算操盘](investment/read/books/duoshou/high-probability-trading.md)
+        - [88.技术交易系统新概念](investment/read/books/duoshou/new-concepts-in-technical-trading-systems.md)
       - [国内投资系列](investment/read/books/china/intro.md)
         - [林园炒股秘籍](investment/read/books/china/linyuan-secret.md)
         - [讲故事学期货](investment/read/books/china/futures-through-story.md)
