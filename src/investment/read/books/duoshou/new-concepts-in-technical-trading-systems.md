@@ -30,14 +30,14 @@ LBOP = 2 * X - 2 * H + L
 SI = 50 × (N / R) × (K / T)
 N =  (Cₜ − Cₜ₋₁) + 0.5 × (Cₜ − Oₜ) + 0.25 × (Cₜ₋₁ − Oₜ₋₁)
 K = max(|Hₜ − Cₜ₋₁|, |Lₜ − Cₜ₋₁|)
-CSI = K × ADXR × ATR
+CSI = K × ADXR × ATR （越高，趋势越明显，排序工具）
 
-系统：
+六大系统：
 
-1. 抛物线时间/价格系统 - SAR
-2. 波动交易系统 - ATR
-3. 方向交易系统 - DMI/ADX
-4. 趋势平衡点交易系统 - Momentum
+1. 抛物线时间/价格系统 - SAR（CSI较高系统）
+2. 波动交易系统 - ATR/ARC（CSI较高系统）
+3. 方向交易系统 - DMI/ADX（CSI较高系统）
+4. 趋势平衡点交易系统 - MTM（CSI较高系统）
 5. 趋势调整系统 - B1/S1/HBOP/LBOP（同时处理震荡和趋势）
 6. 摆动指数系统 - SI/ASI
 
@@ -47,11 +47,13 @@ CSI = K × ADXR × ATR
 方向：+DM/-DM
 强度：DX
 
-对应技术指标：SAR，ATR，DMI，ADX，ASI，RSI
+对应同花顺技术指标：ATR，SAR，DMI（ADX），ASI，RSI
 
 波动止损类：SAR，ATR
-方向强度类：DMI，ADX
+方向强度类：DMI（ADX）
 动量摆动类：RSI，ASI
+
+所有指标都是价格的函数。
 
 # 其它
 

@@ -2,6 +2,7 @@
 
 - [投资](investment/intro.md)
   - [投资哲学](investment/philosophy/intro.md)
+    - [人物](investment/philosophy/person.md)
   - [投资策略](investment/strategy/intro.md)
   - [投资分析](investment/analysis/intro.md)
     - [财报分析](investment/analysis/financial-report.md) 
@@ -9,6 +10,8 @@
       - [中国中免](investment/analysis/company/601888.md)
     - [量化投资](investment/analysis/quant/intro.md)
       - [经典策略](investment/analysis/quant/classic-strategies.md)
+    - [技术分析](investment/analysis/tech-analysis/intro.md)
+      - [技术指标](investment/analysis/tech-analysis/tech-indicator.md)
   - [投资交易](investment/trade/intro.md)
     - [投资日思](investment/trade/daily-thinking.md)
     - [交易记录](investment/trade/trade-record.md)
