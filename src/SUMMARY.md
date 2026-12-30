@@ -109,6 +109,7 @@
         - [林园炒股秘籍](investment/read/books/china/linyuan-secret.md)
         - [讲故事学期货](investment/read/books/china/futures-through-story.md)
         - [振荡指标MACD-波段操作精解](investment/read/books/china/macd-oscillator.md)
+        - [实现财务自由](investment/read/books/china/achieve-financial-freedom.md)
       - [国外投资系列](investment/read/books/foreign/intro.md)
         - [周期与财富](investment/read/books/foreign/cycle-and-wealth.md) 
         - [机械交易系统](investment/read/books/foreign/mechanical-trading-system.md) 
