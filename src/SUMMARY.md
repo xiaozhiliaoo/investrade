@@ -118,6 +118,7 @@
       - [国外投资系列](investment/read/books/foreign/intro.md)
         - [周期与财富](investment/read/books/foreign/cycle-and-wealth.md) 
         - [机械交易系统](investment/read/books/foreign/mechanical-trading-system.md) 
+        - [交易圣经](investment/read/books/foreign/the-universal-principles-of-successful-trading.md) 
       - [笔记杂记](investment/read/books/journal.md)
     - [证券市场周刊](investment/read/weeklyonstock/weeklyonstock.md)
       - [2026年10月17日-第40期-总3090期](investment/read/weeklyonstock/weeklyonstock-3090.md)
