@@ -1,6 +1,6 @@
 # 经典策略
 
-经典量化策略The Dynamic Break Out Strategya
+经典量化策略动态突破策略 The Dynamic Break Out Strategy
 
 经典量化策略周内效应
 
@@ -12,7 +12,7 @@
 
 经典量化策略动态多因子策略
 
-经典量化策略Ghost Trading StrategyMoving
+经典量化策略Ghost Trading Strategy Moving
 
 经典量化策略恒温器
 
@@ -36,7 +36,7 @@ TB开拓者Superman
 
 美国交易冠军冠军策略2560
 
-youtube网红策略200EMA+MACD trading strategy
+YouTube网红策略200EMA+MACD trading strategy
 
 短线量化策略双七
 
@@ -51,10 +51,6 @@ youtube网红策略200EMA+MACD trading strategy
 Richard Saidenberg
 
 ## 菲阿里四价
-
-
-
-
 
 # 零基础学量化—MC版
 
